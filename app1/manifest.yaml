@@ -15,7 +15,7 @@ spec:
     metadata:
       labels:
         app: app-1
-    purpose: ingress-demo
+        purpose: ingress-demo
     spec:
       containers:
       - name: app-1
